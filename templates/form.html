@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Page</title>
+</head>
+<body>
+ <div class="Calculate">
+    <h1>Calculate average marks</h1>
+
+    <!-- Main Input For Receiving Query to our Flask App -->
+    <form action="{{ url_for('form') }}" method="post">
+        <input type="text" name="maths" placeholder="Maths" required="required" />
+        <input type="text" name="science" placeholder="Science" required="required" />
+        <input type="text" name="history" placeholder="History" required="required" />
+
+        <button type="submit">Calculate Button</button>
+    </form>
+
+    <br>
+    The average marks is {{ score }}
+    <br>
+ </div>
+</body>
+</html>
